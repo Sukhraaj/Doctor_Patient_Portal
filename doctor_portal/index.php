@@ -1,0 +1,1 @@
+<script>window.location.assign('doctor_login.php')</script>
